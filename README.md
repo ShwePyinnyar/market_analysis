@@ -398,23 +398,6 @@ Highlights products with no sales activity.
 
 ## 🚀 Summary
 
-This visualization layer transforms the data model into an **interactive dashboard**, enabling:
-
-* High-level performance monitoring
-* Deep product and regional analysis
-* Identification of business opportunities and issues
-
----
-
-
-## 📂 File
-
-* `Market_Report.pbix`
-
----
-
-## 🚀 Summary
-
 This project showcases a complete Power BI workflow — from raw data ingestion to building a robust analytical model with meaningful business insights.
 
 ---
